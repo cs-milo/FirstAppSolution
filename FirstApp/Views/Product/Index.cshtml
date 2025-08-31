@@ -1,0 +1,36 @@
+@model IEnumerable<FirstApp.Models.Product>
+
+<h1>Products</h1>
+
+@if (TempData["Message"] is string msg)
+{
+    <div class="notice">@msg</div>
+}
+
+<p><strong>Total Value:</strong> @((ViewData["TotalValue"] ?? 0m).ToString())</p>
+
+<p>
+    <a class="btn" asp-action="Create">Add New Product</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Category</th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var p in Model)
+{
+        <tr>
+            <td>@p.Id</td>
+            <td>@p.Name</td>
+            <td>@p.Price.ToString("C")</td>
+            <td>@p.Category</td>
+        </tr>
+}
+    </tbody>
+</table>
