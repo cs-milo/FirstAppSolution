@@ -19,8 +19,3 @@ It shows a list of products and lets you add a new one with a form.
 - Registered as **Transient** in `Program.cs`.  
 - Injected into `ProductController` via constructor and used in `Index()`.  
 - Unit test lives in `FirstApp.Tests/` (xUnit) to show testability.
-
-## Screenshot
-Add a screenshot of the app running here:  
-
-![App running](screenshots/app-running.png)
